@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../../Upgrad_Mini_Project_3/AppointmentAPI/AppointmentAPI.csproj" />
+  <Project Path="../../Upgrad_Mini_Project_3/AuthAPI/AuthAPI.csproj" />
+  <Project Path="../../Upgrad_Mini_Project_3/DoctorAPI/DoctorAPI.csproj" />
+  <Project Path="../../Upgrad_Mini_Project_3/GatewayAPI/GatewayAPI.csproj" />
+  <Project Path="../../Upgrad_Mini_Project_3/PatientAPI/PatientAPI.csproj" />
+</Solution>
