@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_4\\Solution1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{085D37A8-9BDB-01A2-13AF-34149362A0D2}|..\\..\\Upgrad_Mini_Project_3\\GatewayAPI\\GatewayAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\gatewayapi\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974CD26E-D4A2-6323-C065-B678D0A7DDB4}|..\\..\\Upgrad_Mini_Project_3\\DoctorAPI\\DoctorAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\doctorapi\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2633F047-AA9E-A80D-C051-43497F31CB93}|..\\..\\Upgrad_Mini_Project_3\\AuthAPI\\AuthAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\authapi\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3009EBB-AFBB-DAA8-02D0-44B20212225D}|..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\AppointmentAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\appointmentapi\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3009EBB-AFBB-DAA8-02D0-44B20212225D}|..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\AppointmentAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\appointmentapi\\appointmentapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B79CF41E-A7FA-A3CD-B943-6C1BBA6A3CC0}|..\\..\\Upgrad_Mini_Project_3\\PatientAPI\\PatientAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\patientapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974CD26E-D4A2-6323-C065-B678D0A7DDB4}|..\\..\\Upgrad_Mini_Project_3\\DoctorAPI\\DoctorAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\doctorapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2633F047-AA9E-A80D-C051-43497F31CB93}|..\\..\\Upgrad_Mini_Project_3\\AuthAPI\\AuthAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3009EBB-AFBB-DAA8-02D0-44B20212225D}|..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\AppointmentAPI.csproj|d:\\my folders\\upgrad\\upgrad_mini_project_3\\appointmentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile.txt",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\DoctorAPI\\Dockerfile.txt",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\DoctorAPI\\Dockerfile.txt",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\DoctorAPI\\Dockerfile.txt",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\DoctorAPI\\Dockerfile.txt",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-14T07:48:05.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile.txt",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AuthAPI\\Dockerfile.txt",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\AuthAPI\\Dockerfile.txt",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AuthAPI\\Dockerfile.txt",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\AuthAPI\\Dockerfile.txt",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-14T07:47:34.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dockerfile.txt",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AppointmentAPI\\Dockerfile.txt",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\Dockerfile.txt",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AppointmentAPI\\Dockerfile.txt",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\Dockerfile.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-14T07:43:08.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\PatientAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\PatientAPI\\appsettings.json",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\PatientAPI\\appsettings.json",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\PatientAPI\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAIAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T05:39:28.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\DoctorAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\DoctorAPI\\appsettings.json",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\DoctorAPI\\appsettings.json",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\DoctorAPI\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T05:34:31.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AuthAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\AuthAPI\\appsettings.json",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AuthAPI\\appsettings.json",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\AuthAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T05:28:27.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\GatewayAPI\\ocelot.json",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\GatewayAPI\\ocelot.json",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\GatewayAPI\\ocelot.json",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\GatewayAPI\\ocelot.json",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAE0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T04:54:47.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AppointmentAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\appsettings.json",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AppointmentAPI\\appsettings.json",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T04:42:34.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppointmentAPI.csproj",
+              "DocumentMoniker": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AppointmentAPI\\AppointmentAPI.csproj",
+              "RelativeDocumentMoniker": "..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\AppointmentAPI.csproj",
+              "ToolTip": "D:\\My Folders\\Upgrad\\Upgrad_Mini_Project_3\\AppointmentAPI\\AppointmentAPI.csproj",
+              "RelativeToolTip": "..\\..\\Upgrad_Mini_Project_3\\AppointmentAPI\\AppointmentAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T01:59:34.072Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
